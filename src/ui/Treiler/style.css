@@ -1,0 +1,35 @@
+.treiler__overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #0A0B0B;
+    z-index: 1000;
+}
+
+.treiler {
+    position: relative;
+    margin: 0 auto;
+    margin-top: 100px;
+    max-width: 960px;
+    width: 100%;
+    max-height: 455px;
+}
+
+.treiler__content {
+    text-align: center;
+    width: 100%;
+    height: 100%;
+    border-radius: 24px;
+}
+
+.treiler__close {
+    position: absolute;
+    top: 100px;
+    right: 200px;
+    padding: 7px;
+    background-color: #fff;
+    border-radius: 24px;
+    cursor: pointer;
+}

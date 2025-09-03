@@ -1,0 +1,156 @@
+body {
+    font-family: "Play", sans-serif;
+}
+
+:root {
+    --meta-color: #93969A;
+    --color-white: #fff;
+    --btnTrailer-color: #67A5EB;
+    --btn-about: #393B3C;
+}
+
+.recommended {
+    padding-bottom: 64px;
+}
+
+.recommended__container {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.recommended__left-content {
+    max-width: 600px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.reccommended__right-content {
+    background-size: cover;
+    background-position: center;
+    max-width: 680px;
+    width: 100%;
+    height: 552px;
+    border-radius: 16px;
+}
+
+.reccommended__right-content img {
+    border-radius: 16px;
+}
+
+.recommended__movieMeta {
+    padding-bottom: 16px;
+    gap: 16px;
+    align-items: center;
+    font-size: 18px;
+    color: var(--meta-color);
+}
+
+.recommended__title {
+    margin: 0;
+    padding: 0;
+    padding-bottom: 16px;
+    font-weight: 600;
+    font-size: 48px;
+    color: var(--color-white);
+}
+
+.recommended__descr {
+    margin: 0;
+    padding: 0;
+    padding-bottom: 60px;
+    font-size: 24px;
+    color: var(--meta-color);
+}
+
+.recommended__mark {
+    position: relative;
+    text-align: center;
+    padding: 4px 12px 4px 32px;
+    border-radius: 16px;
+    color: var(--color-white);
+    font-weight: bold;
+}
+
+.red-rating {
+    background-color: #C82020;
+}
+
+.grey-rating {
+    background-color: #777777;
+}
+
+.green-rating {
+    background-color: #308E21;
+}
+
+.gold-rating {
+    background-color: #A59400;
+}
+
+.recommended__mark::before {
+    content: url('../../assets/image/star-icon.svg');
+    position: absolute;
+    left: 10px;
+    width: 16px;
+    height: 16px;
+}
+
+.recommended__btn {
+    gap: 16px;
+}
+
+.btn-about {
+    color: var(--color-white);
+    font-weight: 700;
+    font-size: 18px;
+}
+
+.btn-treiler {
+    margin: 0;
+    padding: 16px 48px;
+    background-color: var(--btnTrailer-color);
+    color: var(--color-white);
+    font-weight: 700;
+    font-size: 18px;
+    border-radius: 28px;
+    transition: all 0.5s ease-in-out;
+}
+
+.btn-treiler:hover {
+    background-color: var(--color-white);
+    color: var(--btn-about);
+}
+
+.btn-treiler:focus {
+    background-color: #45526E;
+    color: #FFFFFF80;
+}
+
+.btn-about {
+    margin: 0;
+    padding: 16px 48px;
+    background-color: var(--btn-about);
+    border-radius: 28px;
+    transition: all 0.5s ease-in-out;
+
+}
+
+.btn-about:hover {
+    background-color: var(--color-white);
+    color: var(--btn-about);
+}
+
+.btn-icon {
+    margin: 0;
+    padding: 16px 22px;
+    background-color: var(--btn-about);
+    border-radius: 28px;
+    transition: filter 0.5s ease-in-out;
+}
+
+.btn-icon:hover {
+    filter: brightness(0.9);
+}

@@ -1,0 +1,74 @@
+.settings__list {
+    flex-direction: column;
+    gap: 40px;
+}
+
+.settings__iten-initials {
+    padding-bottom: 4px;
+    font-size: 18px;
+    line-height: 32px;
+}
+
+.settings__item-dots {
+    font-size: 24px;
+    line-height: 32px;
+}
+
+.settings__item:nth-child(2) {
+    padding-bottom: 64px;
+}
+
+.settings__item {
+    align-items: center;
+    gap: 16px;
+}
+
+.settings__item-withAvatar {
+    align-items: center;
+    gap: 16px;
+}
+
+.settings__item-avatar {
+    padding: 14px;
+    font-size: 24px;
+    font-weight: 700;
+    background-color: #FFFFFF80;
+    border-radius: 30px;
+}
+
+avatar-img {
+    width: 22px;
+    height: 18px;
+    z-index: 10000;
+}
+
+.avatar {
+    padding: 18px;
+    background-color: #FFFFFF80;
+    border-radius: 30px;
+}
+
+.settings__btn {
+    margin: 0;
+    padding: 16px 48px;
+    font-size: 18px;
+    font-weight: 700;
+    background-color: #67A5EB;
+    color: var(--color-white);
+    border-radius: 28px;
+    transition: all 0.5s ease-in-out;
+}
+
+.settings__btn:hover {
+    background-color: #fff;
+    color: #000;
+}
+
+.settings__btn:focus {
+    background-color: #45526E;
+    color: #FFFFFF80;
+}
+
+.profile__main {
+    padding-bottom: 120px;
+}

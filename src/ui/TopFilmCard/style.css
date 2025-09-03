@@ -1,0 +1,43 @@
+.topFilms__item {
+    max-width: 224px;
+    height: 336px;
+    margin-bottom: 120px;
+    border-radius: 16px;
+    box-shadow: #FFFFFF54 0px 0px 80px;
+    cursor: pointer;
+    transition: all .3s ease-in-out;
+}
+
+.topFilms__item:hover{
+    transform: scale(1.05);
+    filter: brightness(0.8);
+}
+
+.topFilms__img-wrapper {
+    position: relative;
+    display: inline-block;
+}
+
+.topFilms__item-img {
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 224px;
+    height: 336px;
+    border-radius: 16px;
+}
+
+.topFilms__index {
+    position: absolute;
+    top: -12px;
+    left: -12px;
+    background-color: #fff;
+    color: #6A5DC2;
+    padding: 8px 24px;
+    font-size: 24px;
+    font-weight: bold;
+    border-radius: 50px;
+}
+
+.topFilms__pb {
+    margin-bottom: 64px;
+}

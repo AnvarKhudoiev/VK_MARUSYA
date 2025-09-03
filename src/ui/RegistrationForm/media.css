@@ -1,0 +1,122 @@
+@media (max-width: 1055px) {
+    .register__close {
+        width: 7%;
+        right: -50px;
+    }
+
+    .register__btn-create {
+        font-size: 15px;
+    }
+
+    .register__btn-password {
+        font-size: 15px;
+    }
+
+
+}
+
+@media (max-width: 885px) {
+
+    .register__auth-ma {
+        margin-top: 48px;
+        width: 200px;
+    }
+
+    .register__input-icon {
+        top: 6px;
+        left: 27px;
+        width: 20px;
+    }
+
+    .register__password {
+        top: 5px;
+    }
+
+    .register__btn-create {
+        padding: 16px 78px;
+        font-size: 14px;
+    }
+
+    .register__btn-password {
+        font-size: 15px;
+    }
+
+    .register__btn-cont {
+        padding-bottom: 48px;
+    }
+
+    .register__input {
+        max-width: 309px;
+        width: 100%;
+        padding-top: 10px;
+        padding-bottom: 10px;
+        padding-left: 40px;
+        font-size: 12px;
+        border-radius: 6px;
+    }
+}
+
+@media (max-width: 750px) {
+    .register__content {
+        width: 85%;
+    }
+
+    .register__btn-cont {
+        padding-bottom: 32px;
+    }
+
+    .register__auth-ma {
+        width: 35%;
+        margin: 0 auto;
+        margin-top: 32px;
+    }
+
+    .register__form {
+        padding-top: 30px;
+    }
+
+    .register__close {
+        right: 0;
+    }
+
+    .register__input {
+        font-size: 8px;
+    }
+
+    .register__input-icon {
+        top: 2px;
+        left: 12px;
+        transform: scale(0.9);
+    }
+
+    .register__btn-create {
+        padding: 16px 72px;
+        font-size: 9px;
+    }
+
+    .register__btn-password {
+        font-size: 14px;
+    }
+}
+
+
+@media (max-width:550px) {
+    .register__content {
+        margin: 0 auto;
+        width: 65%;
+    }
+
+    .register__close {
+        right: 30px;
+    }
+
+    .register__btn-cont{
+        padding-bottom: 17px;
+    }
+
+    .register__btn-create {
+        margin-bottom: 17px;
+        padding: 10px 55px;
+        font-size:8px;
+    }
+}

@@ -1,0 +1,203 @@
+@media (max-width: 1300px) {
+    .recommended__left-content {
+        max-width: 553px;
+    }
+
+    .header__btn-auth {
+        font-size: 14px;
+    }
+}
+
+
+@media (max-width: 1210px) {
+    .recommended__container {
+        gap: 20px;
+    }
+
+    .recommended__title {
+        font-size: 36px;
+    }
+
+    .recommended__movieMeta {
+        font-size: 14px;
+    }
+
+    .recommended__descr {
+        font-size: 18px;
+    }
+
+    .btn {
+        font-size: 14px;
+    }
+
+    .btn-treiler {
+        padding: 14px 36px;
+    }
+
+    .btn-about {
+        padding: 14px 36px;
+    }
+}
+
+@media (max-width: 1050px) {
+    .reccommended__right-content {
+        height: 480px;
+    }
+}
+
+
+@media (max-width: 955px) {
+    .reccommended__right-content {
+        height: 400px;
+    }
+
+    .recommended__title {
+        font-size: 32px;
+    }
+
+
+    .recommended__descr {
+        font-size: 16px;
+    }
+
+    .btn {
+        font-size: 14px;
+    }
+
+    .btn-treiler {
+        padding: 14px 32px;
+    }
+
+    .btn-about {
+        padding: 14px 32px;
+    }
+}
+
+@media (max-width: 880px) {
+    .reccommended__right-content {
+        height: 350px;
+    }
+
+    .recommended__title {
+        font-size: 28px;
+    }
+
+    .recommended__descr {
+        font-size: 16px;
+    }
+
+    .btn {
+        font-size: 14px;
+    }
+
+    .btn-treiler {
+        padding: 12px 28px;
+    }
+
+    .btn-about {
+        padding: 12px 28px;
+    }
+
+    .btn-icon {
+        padding: 12px 18px;
+    }
+
+    .btn-icon svg {
+        height: 22px;
+        width: 22px;
+    }
+}
+
+
+@media (max-width: 800px) {
+    .reccommended__right-content {
+        height: 350px;
+    }
+
+    .recommended__title {
+        font-size: 28px;
+    }
+
+
+    .recommended__descr {
+        font-size: 16px;
+    }
+
+    .btn {
+        font-size: 14px;
+    }
+
+    .btn-treiler {
+        padding: 12px 28px;
+    }
+
+    .btn-about {
+        padding: 12px 28px;
+    }
+
+    .btn-icon {
+        padding: 6px 12px;
+    }
+
+    .btn-icon svg {
+        height: 14px;
+        width: 14px;
+    }
+}
+
+@media (max-width: 750px) {
+
+    .recommended__container {
+        flex-direction: column-reverse;
+    }
+
+    .recommended__left-content {
+        max-width: 640px;
+    }
+
+    .recommended__title {
+        padding-bottom: 12px;
+    }
+
+    .recommended__descr {
+        padding-bottom: 32px;
+    }
+
+    .btn-treiler,
+    .btn-about {
+        padding: 15px 51px;
+    }
+
+    .btn-icon {
+        padding: 6px 15px;
+    }
+
+    .btn-icon svg {
+        height: 16px;
+        width: 16px;
+    }
+}
+
+@media (max-width: 550px) {
+
+    .recommended__btn {
+        flex-wrap: wrap;
+    }
+
+    .btn-treiler {
+        width: 100%;
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 425px) {
+
+    .btn-treiler {
+        width: 100%;
+        font-size: 16px;
+    }
+
+    .btn-about {
+        width: 60%;
+    }
+}

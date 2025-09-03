@@ -1,0 +1,71 @@
+#app {
+    height: 100%;
+}
+
+html,
+body {
+    position: relative;
+    height: 100%;
+}
+
+.mySwiper {
+    padding-bottom: 42px;
+    width: 90%;
+    height: 100%;
+    border-radius: 8px;
+    background-color: #393B3C;
+}
+
+.swiper-wrapper {
+    top: 20px;
+    left: 20px;
+}
+
+.mySwiper .swiper-wrapper .swiper-slide {
+    text-align: center;
+    font-size: 18px;
+    background-color: transparent;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    width: 80%;
+    flex-direction: column
+}
+
+.swiper-slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+.mySwiper .swiper-wrapper .swiper-slide:nth-child(2n) {
+    width: 60%;
+}
+
+.mySwiper .swiper-wrapper .swiper-slide:nth-child(3n) {
+    width: 40%;
+}
+
+
+
+/* Finder Mobile Card */
+
+.carousel-fn__img {
+    margin-bottom: 16px;
+    max-width: 158px;
+    width: 100%;
+    height: 206px;
+    background-size: cover;
+    background-position: center;
+}
+
+.carousel-fn__movieMeta {
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+    padding-bottom: 8px;
+    font-size: 14px;
+    color: var(--meta-color);
+}

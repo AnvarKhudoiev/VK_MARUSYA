@@ -1,0 +1,61 @@
+@media (max-width:750px) {
+    .alice-carousel {
+        padding-bottom: 64px;
+    }
+
+    .carousel-cont .topFilms__item {
+        display: flex;
+        max-width: 100%;
+        margin-bottom: 0px;
+        box-shadow: none;
+    }
+
+    .alice-carousel__stage-item {
+        list-style: none;
+    }
+
+    .topFilms__pb {
+        margin-bottom: 0;
+    }
+
+    .alice-carousel__stage .alice-carousel__stage-item {
+        height: 500px;
+    }
+
+    .topFilms__img-wrapper .topFilms__item-img {
+        width: 100%;
+        height: 500px;
+        position: relative;
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        aspect-ratio: 2 / 3;
+    }
+
+    .topFilms__img-wrapper .topFilms__index {
+        top: 0;
+    }
+
+    .topFilms__title {
+        font-size: 32px;
+    }
+
+    .topFilms__img-wrapper .topFilms__index {
+        left: 0;
+        padding: 8px 22px;
+        font-size: 14px;
+    }
+}
+
+
+@media (max-width: 500px) {
+  
+    .topFilms__img-wrapper .topFilms__item-img {
+        height: 336px;
+    }
+
+    .alice-carousel__stage .alice-carousel__stage-item {
+        height: 336px;
+    }
+    
+}

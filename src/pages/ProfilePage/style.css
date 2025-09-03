@@ -1,0 +1,75 @@
+.profile__container {
+    color: #fff;
+}
+
+.profile__title {
+    padding-bottom: 64px;
+    font-size: 48px;
+    font-weight: 700;
+}
+
+.profile__list {
+    max-width: 575px;
+    padding-bottom: 64px;
+    justify-content: space-between;
+}
+
+.profile__item {
+    position: relative;
+    padding-left: 30px;
+    padding-bottom: 2px;
+    font-size: 24px;
+    line-height: 32px;
+    cursor: pointer;
+}
+
+
+.profile__item::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    height: 2px;
+    width: 0;
+    background-color: #DC5DFC;
+    font-weight: 400;
+    transition: width 0.4s ease-in-out;
+}
+
+.profile__item:hover::after {
+    width: 100%;
+}
+
+.profile__item--active::after {
+    width: 100%;
+}
+
+
+.profile__favorite {
+    position: relative;
+}
+
+.profile__favorite::after {
+    content: url('../../assets/image/fav-icon.svg');
+    position: absolute;
+    top: 2px;
+    left: -30px;
+    width: 24px;
+    height: 24px;
+    background-color: transparent;
+}
+
+
+.profile__settings {
+    position: relative;
+}
+
+.profile__settings::after {
+    content: url('../../assets/image/settings-profile.svg');
+    position: absolute;
+    top: 0;
+    left: -30px;
+    width: 24px;
+    height: 24px;
+    background-color: transparent;
+}

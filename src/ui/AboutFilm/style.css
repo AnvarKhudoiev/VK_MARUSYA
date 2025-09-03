@@ -1,0 +1,74 @@
+.about {
+    font-family: 'Play', sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color:  #fff;
+}
+
+.about__list{
+    flex-direction: column;
+    gap: 24px;
+    padding-bottom: 120px;
+}
+.about__title {
+    padding-bottom: 64px;
+    font-size: 40px;
+    font-weight: 700;
+}
+
+.about__descr {
+    position: relative;
+    font-size: 18px;
+}
+
+.about__descr::after {
+    content: '';
+    position: absolute;
+    bottom: 3px;
+    width: 100%;
+    border: 0.8px dashed #FFFFFF80;
+}
+
+.about__lang{
+    margin-right: 143px;
+}
+
+.about__budjet{
+    margin-right: 73px;
+}
+
+.about__budjet{
+    margin-right: 73px;
+}
+
+.about__revenue{
+    margin-right: 77px;
+}
+
+.about__director{
+    margin-right: 85px;
+}
+
+.about__production{
+    margin-right: 100px;
+}
+
+.about__awards{
+    margin-right: 75px;
+}
+
+
+/* Mobile */
+
+.about__item-mob{
+    gap: 5px;
+    display: flex;
+    flex-direction: column;
+}
+
+.about__descr-mob{
+    color: #FFFFFF80;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+}

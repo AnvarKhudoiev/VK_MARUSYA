@@ -1,0 +1,76 @@
+#app {
+    height: 100%;
+}
+
+html,
+body {
+    position: relative;
+    height: 100%;
+}
+
+body {
+    font-family:
+        Helvetica Neue,
+        Helvetica,
+        Arial,
+        sans-serif;
+    font-size: 14px;
+    color: #fff;
+    margin: 0;
+    padding: 0;
+}
+
+.swiper {
+    width: 100%;
+    height: 100%;
+}
+
+.swiper-slide {
+    text-align: center;
+    font-size: 18px;
+
+    /* Center slide text vertically */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.swiper-slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 16px;
+}
+
+.swiper-slide {
+    padding-left: 20px;
+    width: 70%;
+}
+
+.swiper-pagination {
+    display: none !important;
+}
+
+
+.mySwiper-genre .swiper-wrapper {
+    height: 600px;
+}
+
+.slide-card {
+
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0px 0px 52px 13px #FFFFFF54;
+    transition: transform 0.3s ease;
+}
+
+.slide-card:hover {
+    transform: scale(1.03);
+}
+
+.slide-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+}

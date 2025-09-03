@@ -1,0 +1,145 @@
+@media (max-width: 1000px) {
+    .settings__item-avatar {
+        font-size: 18px;
+    }
+
+    .settings__item-dots {
+        font-size: 1.4em;
+    }
+}
+
+@media (max-width: 880px) {
+    .profile__title {
+        font-size: 42px;
+    }
+}
+
+@media (max-width: 750px) {
+    .profile__title {
+        font-size: 36px;
+    }
+
+    .settings__item {
+        font-size: 18px;
+    }
+
+}
+
+
+@media (max-width: 550px) {
+    .profile__main {
+        padding-bottom: 232px;
+    }
+
+    .profile__list {
+        justify-content: initial;
+        gap: 20px;
+    }
+
+    .profile__title {
+        font-size: 24px;
+    }
+
+    .profile__item {
+        font-size: 18px;
+    }
+
+
+    .settings__item-initials {
+        font-size: 14px;
+    }
+
+    .settings__item-dots {
+        font-size: 18px;
+    }
+
+    .settings__item:nth-child(2) {
+        padding-bottom: 40px;
+    }
+
+    .settings__item .settings__btn {
+        padding: 16px 84.5px;
+    }
+}
+
+
+@media (max-width:465px) {
+
+    .profile__item {
+        padding-left: 26px;
+        font-size: 14px;
+    }
+
+    .profile__favorite::after,
+    .profile__settings::after {
+        top: -3px;
+        left: -25px;
+        transform: scale(0.6);
+    }
+
+    .settings__item-about .settings__item-dots {
+        font-size: 16px;
+        line-height: 20px;
+    }
+
+    .settings__item-about .settings__item-initials {
+        font-size: 10px;
+    }
+
+    .settings__item .settings__item-avatar {
+        font-size: 16px;
+    }
+
+    .settings__item .avatar {
+        padding: 14px;
+    }
+
+    .avatar-img {
+        transform: scale(0.9);
+    }
+}
+
+
+
+@media (max-width: 385px) {
+
+    .profile__list {
+        flex-direction: column;
+    }
+
+    .profile__settings {
+        width: 200px;
+    }
+
+    .profile__title{
+        padding-bottom: 40px;
+    }
+
+    .settings__item .settings__btn {
+        font-size: 14px;
+    }
+
+    .settings__item:nth-child(2) {
+        padding-bottom: 40px;
+    }
+
+    .profile__list {
+        padding-bottom: 67px;
+    }
+
+    .settings__item .settings__item-avatar {
+        padding: 12px
+    }
+
+    .settings__item {
+        font-size: 0;
+    }
+
+    .settings__item .avatar {
+        padding: 12px 12px 10px 12px;
+    }
+
+    .avatar-img {
+        transform: scale(0.8);
+    }
+}

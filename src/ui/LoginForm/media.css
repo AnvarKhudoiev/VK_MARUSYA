@@ -1,0 +1,150 @@
+@media (max-width: 1055px) {
+    .login__close {
+        width: 7%;
+        right: -30px;
+    }
+
+    .login__content {
+        width: 90%;
+    }
+
+    .login__auth-ma {
+        width: 200px;
+    }
+
+    .login__btn-enter {
+        padding: 16px 124px;
+    }
+}
+
+@media (max-width: 850px) {
+    .login__close {
+        width: 7%;
+        right: 0;
+    }
+
+    .login__content {
+        width: 80%;
+    }
+
+    .login__auth-ma {
+        width: 130px;
+    }
+
+    .login__input-icon {
+        top: 12px;
+        left: 17px;
+        width: 22px;
+        height: 23px;
+    }
+
+    .login__input {
+        font-size: 12px;
+    }
+
+    .login__btn-enter {
+        padding: 16px 103px;
+        font-size: 14px;
+    }
+
+    .login__btn-cont {
+        margin-bottom: 0;
+    }
+
+    .login__btn-register {
+        margin-bottom: 44px;
+    }
+}
+
+@media (max-width:600px) {
+    .login {
+        width: 360px;
+    }
+
+    .login__content {
+        width: 100%;
+    }
+
+    .login__close {
+        right: -35px;
+        padding: 5px;
+    }
+}
+
+@media (max-width:600px) {
+    .login {
+        width: 320px;
+    }
+
+    .login__btn-register {
+        font-size: 14px;
+    }
+
+    .login__input {
+        padding-left: 45px;
+        font-size: 9px;
+    }
+
+    .login__input-icon {
+        top: 9px;
+        transform: scale(0.9);
+    }
+
+    .login__btn-enter {
+        padding: 13px 100px;
+    }
+}
+
+@media (max-width: 450px) {
+    .login {
+        width: 280px;
+    }
+
+    .login__btn-enter {
+        padding: 12px 80px;
+        font-size: 11px;
+    }
+
+    .login__btn-register {
+        margin-bottom: 20px;
+    }
+
+    .login__auth-ma {
+        width: 101px;
+        margin-top: 47px;
+    }
+
+    .login__input {
+        padding-left: 30px;
+        padding-top: 9px;
+        padding-bottom: 9px;
+    }
+
+    .login__btn-enter {
+        margin-bottom: 15px;
+        padding: 8px 65px;
+        font-size: 13px;
+    }
+
+    .login__btn-register {
+        font-size: 12px;
+    }
+
+    .login-password svg {
+        top: 3px;
+    }
+
+    .login__input-icon {
+        left: 8px;
+        transform: scale(0.7);
+    }
+
+    .login__input-icon {
+        top: 5px;
+    }
+
+    .login__close {
+        width: 9%;
+        padding: 7px;
+    }
+}

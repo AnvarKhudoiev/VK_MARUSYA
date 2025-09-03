@@ -1,0 +1,33 @@
+.topFilms {
+    font-family: 'Roboto', sans-serif;
+}
+
+.topFilms__list {
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.topFilms__title {
+    padding-bottom: 64px;
+    font-family: "Play", sans-serif;
+    font-weight: 700;
+    font-size: 40px;
+    font-style: normal;
+    color: #fff;
+}
+
+.alice-carousel__next-btn-wrapper .alice-carousel__next-btn-item {
+    color: #fff;
+}
+
+.alice-carousel__prev-btn .alice-carousel__prev-btn-item {
+    color: #fff;
+}
+
+.alice-carousel__next-btn-wrapper .alice-carousel__next-btn-item:hover {
+    color: #67A5EB;
+}
+
+.alice-carousel__prev-btn .alice-carousel__prev-btn-item:hover {
+    color: #67A5EB;
+}

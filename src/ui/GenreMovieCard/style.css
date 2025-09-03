@@ -1,0 +1,18 @@
+.genre-movie__item {
+    max-width: 224px;
+    height: 336px;
+    box-shadow: #FFFFFF54 0 0 80px;
+    border-radius: 16px;
+    cursor: pointer;
+    transition: all .3s ease-in-out;
+}
+
+.genre-movie__item:hover{
+    transform: scale(1.05);
+    filter: brightness(0.8);
+}
+
+
+.genre-movie__item img {
+    border-radius: 16px;
+}

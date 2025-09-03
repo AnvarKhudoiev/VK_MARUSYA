@@ -1,0 +1,43 @@
+.favorite__item {
+    max-width: 224px;
+    height: 336px;
+    margin-bottom: 64px;
+    border-radius: 16px;
+    box-shadow: #FFFFFF54 0px 0px 80px;
+    cursor: pointer;
+}
+
+.favorite__img-wrapper {
+    position: relative;
+    display: inline-block;
+}
+
+.favorite__item-img {
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 224px;
+    height: 336px;
+    border-radius: 16px;
+    transition: border 200ms ease-in;
+}
+
+.favorite__item-img:hover {
+    border: 1px solid #fff;
+}
+
+.favorite__index {
+    position: absolute;
+    top: -20px;
+    right: -20px;
+    padding: 13px;
+    opacity: 0;
+    visibility: visible;
+    background-color: #fff;
+    border-radius: 30px;
+    transition: all 200ms ease-in;
+}
+
+.favorite__item:hover .favorite__index {
+    opacity: 1;
+    visibility: visible;
+}

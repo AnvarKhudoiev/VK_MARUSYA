@@ -1,0 +1,26 @@
+.genre-movie__container {
+    padding-bottom: 150px;
+}
+
+.genre-movie__list{
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.genre-movie__title{
+    position: relative;
+    padding-left: 30px;
+    padding-bottom: 64px;
+    font-size: 48px;
+    color: #fff;
+    cursor: pointer;
+}
+
+.genre-movie__title::before {
+    content: url('/src/assets/image/side-icon.svg');
+    position: absolute;
+    top: -5px;
+    left: 0;
+}
+

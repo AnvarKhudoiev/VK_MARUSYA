@@ -1,0 +1,19 @@
+.genres__title{
+    padding-bottom: 64px;
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 56px;
+    color:  #fff;
+}
+
+.genre__list{
+    padding-bottom: 64px;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    font-size: 24px;
+    color: #fff;
+}
+
+
+
